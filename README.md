@@ -64,5 +64,150 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-x402 Warehouse Trust Gate is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://x402warehouse.com/
+x402 Warehouse Trust Gate operates a verified marketplace for x402 and MCP APIs, enabling AI agents to access pay‑per‑call services across multiple blockchain networks. The platform provides trust‑checked API access, pre‑payment mechanisms, and comprehensive documentation for developers seeking secure, scalable integration of decentralized services.
+
+**Areas:** Company · Marketplace · Blockchain · API · AI
+
+## x402 Warehouse Trust Gate on APIs.io
+
+Everything profiled for x402 Warehouse Trust Gate is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/x402warehouse-com/](https://apis.io/providers/x402warehouse-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (24)
+
+- [x402 Warehouse Trust Gate Agent Workshop API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-agent-workshop-api/) — The Agent Workshop API from x402 Warehouse Trust Gate, for agent workshop.
+- [x402 Warehouse Trust Gate Agents API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-agents-api/) — The Agents API from x402 Warehouse Trust Gate, for agents.
+- [x402 Warehouse Trust Gate AI Agents API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-ai-agents-api/) — The AI Agents API from x402 Warehouse Trust Gate, for ai agents.
+- [x402 Warehouse Trust Gate Commerce API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-commerce-api/) — The Commerce API from x402 Warehouse Trust Gate, for commerce.
+- [x402 Warehouse Trust Gate Compliance API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-compliance-api/) — The Compliance API from x402 Warehouse Trust Gate, for compliance.
+- [x402 Warehouse Trust Gate Compliance & KYB API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-compliance-kyb-api/) — The Compliance & KYB API from x402 Warehouse Trust Gate, for compliance & kyb.
+- [x402 Warehouse Trust Gate Crypto API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-crypto-api/) — The Crypto API from x402 Warehouse Trust Gate, for crypto.
+- [x402 Warehouse Trust Gate Data API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-data-api/) — The Data API from x402 Warehouse Trust Gate, for data.
+- [x402 Warehouse Trust Gate Data & Dev API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-data-dev-api/) — The Data & Dev API from x402 Warehouse Trust Gate, for data & dev.
+- [x402 Warehouse Trust Gate Data & Dev Utilities API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-data-dev-utilities-api/) — The Data & Dev Utilities API from x402 Warehouse Trust Gate, for data & dev utilities.
+- [x402 Warehouse Trust Gate Finance API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-finance-api/) — The Finance API from x402 Warehouse Trust Gate, for finance.
+- [x402 Warehouse Trust Gate Freight & Logistics API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-freight-logistics-api/) — The Freight & Logistics API from x402 Warehouse Trust Gate, for freight & logistics.
+- [x402 Warehouse Trust Gate Health API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-health-api/) — The Health API from x402 Warehouse Trust Gate, for health.
+- [x402 Warehouse Trust Gate Media API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-media-api/) — The Media API from x402 Warehouse Trust Gate, for media.
+- [x402 Warehouse Trust Gate Money API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-money-api/) — The Money API from x402 Warehouse Trust Gate, for money.
+- [x402 Warehouse Trust Gate Oracle API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-oracle-api/) — The Oracle API from x402 Warehouse Trust Gate, for oracle.
+- [x402 Warehouse Trust Gate Research API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-research-api/) — The Research API from x402 Warehouse Trust Gate, for research.
+- [x402 Warehouse Trust Gate Security API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-security-api/) — The Security API from x402 Warehouse Trust Gate, for security.
+- [x402 Warehouse Trust Gate Security Desk API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-security-desk-api/) — The Security Desk API from x402 Warehouse Trust Gate, for security desk.
+- [x402 Warehouse Trust Gate Transit API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-transit-api/) — The Transit API from x402 Warehouse Trust Gate, for transit.
+- [x402 Warehouse Trust Gate Utilities API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-utilities-api/) — The Utilities API from x402 Warehouse Trust Gate, for utilities.
+- [x402 Warehouse Trust Gate Utility API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-utility-api/) — The Utility API from x402 Warehouse Trust Gate, for utility.
+- [x402 Warehouse Trust Gate Weather API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-weather-api/) — The Weather API from x402 Warehouse Trust Gate, for weather.
+- [x402 Warehouse Trust Gate Web API](https://apis.io/apis/x402warehouse-com/x402warehouse-com-web-api/) — The Web API from x402 Warehouse Trust Gate, for web.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [x402 Warehouse Trust Gate Agentic Access](https://apis.io/agentic-access/x402warehouse-com/x402warehouse-com-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [x402 Warehouse Trust Gate API Rules](https://apis.io/rules/x402warehouse-com/x402warehouse-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [x402 Warehouse Trust Gate Authentication](https://apis.io/security/x402warehouse-com/x402warehouse-com-authentication/)
+- [x402 Warehouse Trust Gate Domain Security](https://apis.io/security/x402warehouse-com/x402warehouse-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [x402 Warehouse Trust Gate Plans Pricing](https://apis.io/plans/x402warehouse-com/x402warehouse-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://x402warehouse.com/)
+- [Getting started](https://x402warehouse.com/quickstart/)
+- [API reference](https://x402warehouse.com/developers/)
+- [Pricing](https://x402warehouse.com/products/pricing-plan-reader/)
+- [Changelog](https://x402warehouse.com/changelog/)
+- [Security](https://x402warehouse.com/aisles/security/)
+- [Trust centre](https://x402warehouse.com/trust/)
+- [Terms of service](https://x402warehouse.com/terms/)
+- [Privacy policy](https://x402warehouse.com/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 52.0** — developing · rubric 0.46.3 · scored 2027-01-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.3 |
+| Contract quality | 52.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 36.5 |
+| Access clarity | 47.2 |
+
+**Agent readiness 52.0** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | near-conformant (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | full |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
+
+**Regulatory alignment 30.0** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/x402warehouse-com/](https://apis.io/providers/x402warehouse-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for x402 Warehouse Trust Gate: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/x402warehouse-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
